@@ -32,8 +32,8 @@ jobs:
     # 直接调用主仓库的公共工作流
     uses: cstkingkey/Actions-OpenWrt/.github/workflows/build-openwrt.yml@main
     with:
-      conf: 'newifi3'
-      repo: 'lean'
+      conf: 'r66s'
+      repo: 'immortal'
       ssh: ${{ github.event.inputs.ssh || 'false' }}
       clean: ${{ github.event.inputs.clean || 'false' }}
       new: ${{ github.event.inputs.new || 'false' }}
