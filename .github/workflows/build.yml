@@ -1,4 +1,4 @@
-name: Build newifi3 OpenWrt
+name: Build r66s OpenWrt
 
 on:
   workflow_dispatch:
